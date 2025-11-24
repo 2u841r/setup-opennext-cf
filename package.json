@@ -1,0 +1,28 @@
+{
+  "name": "setup-opennext-cf",
+  "version": "1.0.0",
+  "description": "NPX script to setup OpenNext.js for Cloudflare",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/2u841r/oncf.git"
+  },
+  "bugs": {
+    "url": "https://github.com/2u841r/oncf/issues"
+  },
+  "main": "setup-opennext-cf.js",
+  "bin": {
+    "setup-opennext-cf": "./setup-opennext-cf.js"
+  },
+  "scripts": {
+    "test": "node setup-opennext-cf.js"
+  },
+  "keywords": [
+    "opennext",
+    "cloudflare",
+    "nextjs",
+    "setup"
+  ],
+  "author": "Zubair Ibn Zamir",
+  "license": "MIT",
+  "preferGlobal": true
+}
