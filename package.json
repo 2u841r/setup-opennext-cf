@@ -1,7 +1,8 @@
 {
   "name": "setup-opennext-cf",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "NPX script to setup OpenNext.js for Cloudflare",
+  "type": "module",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/2u841r/oncf.git"
